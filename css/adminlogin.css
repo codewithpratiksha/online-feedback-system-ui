@@ -1,0 +1,112 @@
+
+body{
+    margin:0;
+    padding:10px;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url("../images/Purple and Pink Gradient Linktree Background.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    font-family:'Segoe UI', sans-serif;
+}
+
+.main-heading{
+  text-align:center;
+  color:#4c0099;
+  font-weight:bold;
+  margin-bottom:20px;
+  letter-spacing:2px;
+}
+
+.login-card{
+    width:100%;
+    max-width:420px;
+    background:rgba(216,178,255,0.9);
+    padding:20px 35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+}
+
+.login-card:hover{
+    transform:translateY(-5px);
+}
+
+.icon-box{
+    text-align:center;
+    font-size:40px;
+    color:#2a284f;
+    margin-bottom:15px;
+}
+
+
+.login-title{
+    text-align:center;
+    color:#2a284f;
+    font-weight:bold;
+    margin-bottom:30px;
+}
+
+
+.form-label{
+    font-weight:bold;
+    color:#2a284f;
+}
+
+
+.custom-input{
+    border-radius:10px;
+    padding:12px;
+}
+
+.custom-input:hover{
+    border-color:#6b66c6;
+    box-shadow:0 0 8px rgba(107,102,198,0.4);
+}
+
+.login-btn{
+    background-color:#55519e;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+
+.login-btn:hover{
+    background-color:#6b66c6;
+    color:white;
+}
+
+@media(max-width:576px){
+
+    body{
+        padding:15px;
+    }
+
+    .login-card{
+        padding:30px 20px;
+        border-radius:15px;
+    }
+
+    .icon-box{
+        font-size:50px;
+    }
+
+    .login-title{
+        font-size:26px;
+        margin-bottom:20px;
+    }
+
+    .custom-input{
+        padding:10px;
+    }
+
+    .login-btn{
+        padding:10px;
+    }
+}

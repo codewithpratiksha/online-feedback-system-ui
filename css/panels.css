@@ -1,0 +1,70 @@
+
+body{
+  margin:0;
+  padding:0;
+  min-height:100vh;
+  background:url("../images/Purple\ and\ Pink\ Gradient\ Linktree\ Background.png");
+  background-repeat:no-repeat;
+  background-size:cover;
+  background-position:center;
+  font-family:'Segoe UI', sans-serif;
+}
+
+.main-container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+}
+
+.main-heading{
+  text-align:center;
+  color:#4c0099;
+  font-weight:700;
+  margin-bottom:50px;
+  letter-spacing:2px;
+}
+
+.panel-card{
+  background:rgba(216,178,255,0.9);
+  padding:40px 25px;
+  border-radius:20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+  transition:0.3s ease;
+  cursor:pointer;
+}
+
+.panel-card:hover{
+  transform:translateY(-8px);
+}
+
+.icon-box{
+  font-size:60px;
+  color:#2a284f;
+  margin-bottom:20px;
+}
+
+.panel-title{
+  font-weight:bold;
+  margin-bottom:15px;
+  color:#2a284f;
+}
+
+.panel-text{
+  color:#555;
+  margin-bottom:25px;
+}
+
+.custom-btn{
+  background-color:#55519e;
+  color:white;
+  border:none;
+  padding:10px 25px;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.custom-btn:hover{
+  background-color:#6b66c6;
+  color:white;
+}

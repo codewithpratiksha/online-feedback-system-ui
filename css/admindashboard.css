@@ -1,0 +1,143 @@
+
+body{
+    margin:0;
+    padding:20px;
+
+    min-height:100vh;
+
+    background:url("../images/Purple and Pink Gradient Linktree Background.png");
+
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+
+    font-family:'Segoe UI', sans-serif;
+}
+
+/* Main Container */
+
+.dashboard-container{
+    padding-top:40px;
+    padding-bottom:40px;
+}
+
+/* Main Heading */
+
+.main-heading{
+    text-align:center;
+
+    color:#4c0099;
+
+    font-weight:bold;
+
+    margin-bottom:40px;
+}
+
+/* Dashboard Card */
+
+.dashboard-card{
+
+    background:rgba(216,178,255,0.9);
+
+    padding:20px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+.dashboard-header{
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:15px;
+
+    margin-bottom:30px;
+}
+
+.dashboard-icon{
+
+    font-size:45px;
+
+    color:#2a284f;
+}
+
+.dashboard-title{
+
+    margin:0;
+
+    color:#2a284f;
+
+    font-weight:700;
+}
+
+
+/* Table */
+
+table{
+    background:white;
+
+    border-radius:10px;
+
+    overflow:hidden;
+}
+
+th{
+    text-align:center;
+}
+
+td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+/* Back Button */
+
+.back-btn{
+
+    background-color:#55519e;
+
+    color:white;
+
+    border:none;
+
+    padding:10px 25px;
+
+    border-radius:10px;
+
+    transition:0.3s;
+}
+
+.back-btn:hover{
+    background-color:#6b66c6;
+    color:white;
+}
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    .dashboard-card{
+        padding:20px;
+    }
+
+    .main-heading{
+        font-size:28px;
+    }
+
+    .dashboard-title{
+        font-size:24px;
+    }
+
+    .icon-box{
+        font-size:50px;
+    }
+
+    table{
+        font-size:14px;
+    }
+}

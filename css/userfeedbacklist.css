@@ -1,0 +1,110 @@
+
+body{
+    margin:0;
+    padding:0;
+    min-height:100vh;
+    background:url("../images/Purple and Pink Gradient Linktree Background.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    font-family:'Segoe UI', sans-serif;
+}
+
+.main-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.main-heading{
+    text-align:center;
+    color:#4c0099;
+    font-weight:bold;
+    padding-bottom:50px;
+    letter-spacing:2px;
+}
+
+.feedback-card{
+    background:rgba(216,178,255,0.9);
+    padding:20px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+}
+
+.feedback-card:hover{
+    transform:translateY(-5px);
+}
+
+.feedback-header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.feedback-icon{
+    font-size:40px;
+    color:#2a284f;
+}
+
+.feedback-title{
+    margin:0;
+    color:#2a284f;
+    font-weight:bold;
+}
+
+table{
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    text-align:center;
+    color:#2a284f;
+}
+
+td{
+    text-align:center;
+    vertical-align:middle;
+}
+
+.logout-btn{
+    background-color:#55519e;
+    color:white;
+    border:none;
+    padding:10px 25px;
+    border-radius:10px;
+    transition:0.3s;
+}
+
+.logout-btn:hover{
+    background-color:#6b66c6;
+    color:white;
+}
+
+@media(max-width:576px){
+
+    .feedback-card{
+        padding:25px 15px;
+    }
+
+    .main-heading{
+        font-size:28px;
+    }
+
+    .feedback-title{
+        font-size:24px;
+    }
+
+    .feedback-icon{
+        font-size:38px;
+    }
+
+    table{
+        font-size:14px;
+    }
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Feedback System</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/userlogin.css">
+</head>
+<body>
+    <div class="container main-container">
+        <h1 class="main-heading">ONLINE FEEDBACK SYSTEM</h1>
+        <div class="row justify-content-center">
+            <div class="col-12 col-sm-10 col-md-8 col-lg-5 ">
+                <div class="login-card">
+                    <div class="login-header">
+                        <i class="fa-solid fa-user login-icon"></i>
+                        <h2 class="login-title">User Login</h2>
+                    </div>
+                    <form method="POST">
+                        <div class="mb-3">
+                            <label for="uname" class="form-label">Username</label>
+                            <input type="text" id="uname" name="uname" class="form-control custom-input" placeholder="Enter username" required>
+                        </div>
+                        <div class="mb-4">
+                            <label for="upass" class="form-label">Password</label>
+                            <input type="password" id="upass" name="upass" class="form-control custom-input" placeholder="Enter password" required>
+                        </div>
+                        <button type="submit" class="btn login-btn w-100">Login</button>
+                        <div class="text-center mt-3">
+                            <a href="user_registration.html" class="register-link">New User? Register Here</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>

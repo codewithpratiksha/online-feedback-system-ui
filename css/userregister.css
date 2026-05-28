@@ -1,0 +1,112 @@
+body{
+    margin:0;
+    padding:10px;
+    min-height:100vh;
+    background:url("../images/Purple and Pink Gradient Linktree Background.png");
+    background-repeat:no-repeat;
+    background-size:cover;
+    background-position:center;
+    font-family:'Segoe UI', sans-serif;
+}
+
+.main-container{
+    min-height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+}
+
+.main-heading{
+    text-align:center;
+    color:#4c0099;
+    font-weight:bold;
+    margin-bottom:20px;
+    letter-spacing:2px;
+}
+
+.registration-card{
+    background:rgba(216,178,255,0.9);
+    padding:20px 35px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.15);
+    transition:0.3s ease;
+}
+
+.registration-card:hover{
+    transform:translateY(-5px);
+}
+
+.register-header{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    gap:15px;
+    margin-bottom:30px;
+}
+
+.register-icon{
+    font-size:40px;
+    color:#2a284f;
+}
+
+.register-title{
+    margin:0;
+    color:#2a284f;
+    font-weight:bold;
+}
+
+.form-label{
+    font-weight:bold;
+    color:#2a284f;
+}
+
+.custom-input{
+    border-radius:10px;
+    padding:12px;
+}
+.custom-input:hover{
+    border-color:#6b66c6;
+    box-shadow:0 0 8px rgba(107,102,198,0.4);
+}
+
+.register-btn{
+    background-color:#55519e;
+    color:white;
+    border:none;
+    padding:12px;
+    border-radius:10px;
+    font-weight:bold;
+    transition:0.3s;
+}
+.register-btn:hover{
+    background-color:#6b66c6;
+    color:white;
+}
+
+.login-link{
+    text-decoration:none;
+    color:#2a284f;
+    font-weight:bold;
+}
+.login-link:hover{
+    text-decoration:underline;
+}
+
+@media(max-width:576px){
+
+    .registration-card{
+        padding:30px 20px;
+    }
+
+    .main-heading{
+        font-size:28px;
+    }
+
+    .register-title{
+        font-size:24px;
+    }
+
+    .register-icon{
+        font-size:38px;
+    }
+}
