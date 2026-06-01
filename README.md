@@ -24,8 +24,6 @@ A responsive frontend web application for collecting and managing user feedback.
 
 ## Screenshots
 
-Add screenshots of:
-
 * Home Page
 * Admin Login
 * Admin Dashboard
